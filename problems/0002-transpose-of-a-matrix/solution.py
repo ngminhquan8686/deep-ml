@@ -8,8 +8,5 @@ def transpose_matrix(a: list[list[int|float]]) -> list[list[int|float]]:
     Returns:
         The transposed matrix of shape (n, m)
     """
-    res = []
     # Your code here
-    for row in zip(*a):
-        res.append(list(row))
-    return res
+    return [list(row) for row in zip(*a)]
