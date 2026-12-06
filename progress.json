@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:04:55.264Z",
+  "generated_at": "2026-12-06T02:34:07.939Z",
   "items": {
     "problem:121": {
       "kind": "problem",
@@ -152,6 +152,19 @@
       "last_pushed_at": "2026-12-06T02:04:54.060Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:308": {
+      "kind": "problem",
+      "id": "308",
+      "title": "Gradient Direction and Magnitude",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/308",
+      "path": "problems/0308-gradient-direction-and-magnitude",
+      "first_solved_at": "2026-12-06T02:34:06.154Z",
+      "last_pushed_at": "2026-12-06T02:34:06.154Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }
