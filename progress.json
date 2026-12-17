@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:44:41.044Z",
+  "generated_at": "2026-12-17T15:04:13.420Z",
   "items": {
     "problem:121": {
       "kind": "problem",
@@ -496,6 +496,19 @@
       "last_pushed_at": "2026-12-17T14:44:39.013Z",
       "language": "python",
       "lines": 20
+    },
+    "intuition:nearest-neighbour": {
+      "kind": "intuition",
+      "id": "nearest-neighbour",
+      "title": "Which fruit is it?",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/nearest-neighbour",
+      "path": "intuition/nearest-neighbour-which-fruit-is-it",
+      "first_solved_at": "2026-12-17T15:04:11.389Z",
+      "last_pushed_at": "2026-12-17T15:04:11.389Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
