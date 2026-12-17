@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**43** solved · 18 problems · 0 labs · 12 math · 13 intuition
+**44** solved · 18 problems · 0 labs · 12 math · 14 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -65,6 +65,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-17 | [solution](intuition/the-shadow-the-shadow) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-17 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 | [Which fruit is it?](https://www.deep-ml.com/intuition/nearest-neighbour) | easy | 2026-12-17 | [solution](intuition/nearest-neighbour-which-fruit-is-it) |
+| [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-17 | [solution](intuition/who-did-better-who-did-better) |
 
 ---
 
